@@ -1,0 +1,242 @@
+:root {
+    --celeste: #87CEEB;
+    --azul-oscuro: #011022;
+    --plomo: #708090;
+    --gris-fondo: #f4f4f4;
+    --blanco: #ffffff;
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', sans-serif; 
+}
+
+body {
+    background-color: var(--gris-fondo);
+}
+
+/* --- BARRA DE NAVEGACIÓN --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    background-color: var(--azul-oscuro);
+    padding: 0 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo { 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+    color: var(--celeste); 
+    font-weight: bold; 
+    font-size: 24px; 
+}
+.logo img { 
+    height: 45px; 
+}
+
+.menu { 
+    display: flex; 
+    gap: 20px; 
+    list-style: none; 
+}
+.menu a { 
+    color: var(--blanco); 
+    text-decoration: none; 
+    transition: 0.3s; 
+}
+.menu a:hover { 
+    color: var(--celeste); 
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    height: 80vh;
+    background: linear-gradient(rgba(1, 16, 34, 0.7), rgba(1, 16, 34, 0.7)), url('lotso.jpg') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--blanco);
+    padding: 20px;
+}
+
+.hero-contenido h1 { 
+    font-size: 3rem; 
+    margin-bottom: 20px; 
+}
+.hero-contenido p { 
+    font-size: 1.2rem; 
+    margin-bottom: 30px; 
+    max-width: 700px; 
+}
+
+/* --- BOTONES --- */
+.btn-principal, .btn-secundario {
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-principal { 
+    background: var(--celeste); 
+    color: var(--blanco); 
+    border: none;
+    cursor: pointer;
+}
+.btn-secundario { 
+    border: 2px solid var(--blanco); 
+    color: var(--blanco); 
+    margin-left: 10px; 
+}
+
+/* --- SECCIONES Y GALERIA --- */
+.contenido-pagina { 
+    padding: 60px 5%; 
+    text-align: center; 
+}
+.galeria { 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 25px; 
+    padding: 40px 0; 
+}
+
+.tarjeta {
+    width: 250px;
+    background: var(--blanco);
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.tarjeta:hover { 
+    transform: translateY(-10px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+}
+.tarjeta img { 
+    width: 100%; 
+    height: 180px; 
+    object-fit: cover; 
+    border-radius: 10px; 
+}
+
+/* --- GRID DE SERVICIOS --- */
+.servicios-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 0;
+}
+
+.servicio-card {
+    width: 280px;
+    background: var(--blanco);
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.servicio-card h3 {
+    color: var(--azul-oscuro);
+    margin-bottom: 10px;
+}
+
+.servicio-card p {
+    color: var(--plomo);
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* --- CONTACTO Y BLOG --- */
+.seccion-contacto { 
+    padding: 80px 10%; 
+    text-align: center; 
+}
+.contacto-flex { 
+    display: flex; 
+    gap: 50px; 
+    margin-top: 40px; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+}
+
+.formulario { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+    width: 100%; 
+    max-width: 500px; 
+}
+.formulario input, .formulario textarea { 
+    padding: 12px; 
+    border: 1px solid #ccc; 
+    border-radius: 8px; 
+    font-size: 1rem;
+}
+
+.btn-retorno { 
+    display: block; 
+    margin-top: 40px; 
+    color: var(--plomo); 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+
+/* Estilos complementarios de Blog */
+.contenedor-blog {
+    padding: 60px 10%;
+}
+.titulo-pagina {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--azul-oscuro);
+}
+.entrada-blog {
+    background: var(--blanco);
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.blog-img {
+    width: 150px;
+    height: 150px;
+    background-color: var(--celeste);
+    border-radius: 8px;
+}
+.blog-info {
+    flex: 1;
+    min-width: 250px;
+}
+.blog-info h2 {
+    color: var(--azul-oscuro);
+    margin-bottom: 10px;
+}
+.blog-info p {
+    color: var(--plomo);
+    margin-bottom: 15px;
+}
+.leer-mas {
+    color: var(--celeste);
+    text-decoration: none;
+    font-weight: bold;
+}
